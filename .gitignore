@@ -1,0 +1,30 @@
+# Build artifacts
+.pio/
+build/
+_build/
+build_mburner/
+.pioenvs/
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+*.o
+*.pyc
+__pycache__/
+
+# Local secrets / credentials
+secrets.h.local
+credits_auth.json
+*.bak
+*.prev
+*.private.*
+*.log
+*.bmp
+*.wav
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
